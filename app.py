@@ -111,4 +111,4 @@ if st.button("⚡ تحليل وإصدار القرار الذكي", use_containe
         """,
         unsafe_allow_html=True,
         )
-    
+
